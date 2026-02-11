@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Movie Explorer</h1>
+            <p>Discover your next favorite movie</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" id="movieSearch" placeholder="Search movies by title...">
+            </div>
+            
+            <div class="filter-section">
+                <div class="year-filter">
+                    <label for="yearStart">Year Range:</label>
+                    <input type="number" id="yearStart" min="1900" max="2023" placeholder="From">
+                    <input type="number" id="yearEnd" min="1900" max="2023" placeholder="To">
+                </div>
+
+                <div class="genre-selector">
+                    <label for="genres">Select Genres:</label>
+                    <select id="genres" multiple>
+                        <option value="Action">Action</option>
+                        <option value="Adventure">Adventure</option>
+                        <option value="Animation">Animation</option>
+                        <option value="Children">Children</option>
+                        <option value="Comedy">Comedy</option>
+                        <option value="Crime">Crime</option>
+                        <option value="Documentary">Documentary</option>
+                        <option value="Drama">Drama</option>
+                        <option value="Fantasy">Fantasy</option>
+                        <option value="Film-Noir">Film-Noir</option>
+                        <option value="Horror">Horror</option>
+                        <option value="IMAX">IMAX</option>
+                        <option value="Musical">Musical</option>
+                        <option value="Mystery">Mystery</option>
+                        <option value="Romance">Romance</option>
+                        <option value="Sci-Fi">Sci-Fi</option>
+                        <option value="Thriller">Thriller</option>
+                        <option value="War">War</option>
+                        <option value="Western">Western</option>
+                    </select>
+                </div>
+            </div>
+            <button onclick="findMovies()" class="search-button">Find Movies</button>
+        </div>
+
+        <div class="results-container">
+            <div class="results-section">
+                <h2>Results</h2>
+                <div id="movieResults" class="movie-grid"></div>
+            </div>
+
+            <div class="recommendations-section">
+                <h2>You Might Also Like</h2>
+                <div id="recommendations" class="movie-grid"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
